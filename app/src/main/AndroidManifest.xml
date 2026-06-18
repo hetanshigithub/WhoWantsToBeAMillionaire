@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.hetanshis.whowantstobeamillionaire">
+
+    <application
+        android:allowBackup="true"
+        android:label="@string/app_name"
+        android:icon="@mipmap/ic_launcher">
+
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".WinActivity" android:exported="false" />
+        <activity android:name=".LoseEarlyActivity" android:exported="false" />
+        <activity android:name=".LoseFinalActivity" android:exported="false" />
+
+        <activity android:name=".Question1Activity" android:exported="false" />
+        <activity android:name=".Question2Activity" android:exported="false" />
+        <activity android:name=".Question3Activity" android:exported="false" />
+        <activity android:name=".Question4Activity" android:exported="false" />
+        <activity android:name=".Question5Activity" android:exported="false" />
+        <activity android:name=".Question6Activity" android:exported="false" />
+        <activity android:name=".Question7Activity" android:exported="false" />
+        <activity android:name=".Question8Activity" android:exported="false" />
+        <activity android:name=".Question9Activity" android:exported="false" />
+        <activity android:name=".Question10Activity" android:exported="false" />
+
+    </application>
+</manifest>
+
+
